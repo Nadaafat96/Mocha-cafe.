@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOCHA Cafe</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header><h1>☕ MOCHA Café</h1><nav>
+<a href="#home">Home</a><a href="#menu">Menu</a><a href="#cart">My Cart</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav></header>
+<section class="hero" id="home"><div class="hero-content">
+<p class="eyebrow">FRESH COFFEE • GOOD MOOD</p><h2>Your Daily Cup<br>of Happiness</h2>
+<p>Good coffee, cozy moments, and a little happiness in every cup.</p>
+<a href="#menu" class="btn">Explore Our Menu</a></div></section>
+<section id="menu"><h2 class="section-title">Our Coffee Menu</h2><p class="section-subtitle">Made fresh, just for you.</p>
+<div class="menu-container">
+<div class="menu-card"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600" alt="Espresso"><div class="card-content"><h3>Espresso</h3><p>Rich and strong classic coffee.</p><h4>55 EGP</h4><button onclick="addToCart('Espresso',55)">Add to Cart</button></div></div>
+<div class="menu-card"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Iced Latte"><div class="card-content"><h3>Iced Latte</h3><p>Chilled milk coffee with espresso.</p><h4>85 EGP</h4><button onclick="addToCart('Iced Latte',85)">Add to Cart</button></div></div>
+<div class="menu-card"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600" alt="Cappuccino"><div class="card-content"><h3>Cappuccino</h3><p>Espresso with creamy milk foam.</p><h4>75 EGP</h4><button onclick="addToCart('Cappuccino',75)">Add to Cart</button></div></div>
+<div class="menu-card"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="Hot Chocolate"><div class="card-content"><h3>Hot Chocolate</h3><p>Warm chocolate for a cozy moment.</p><h4>70 EGP</h4><button onclick="addToCart('Hot Chocolate',70)">Add to Cart</button></div></div>
+</div></section>
+<section class="cart-section" id="cart"><h2>Your Order</h2><div id="cart-items"><p>Your cart is empty!</p></div>
+<h3>Total: <span id="total">0</span> EGP</h3><button onclick="checkout()">Place Order</button></section>
+<section class="about" id="about"><h2>About MOCHA</h2><p>We believe every cup of coffee should bring comfort, flavor, and happiness. Visit us and enjoy your favorite drink.</p></section>
+<section class="contact" id="contact"><h2>Visit Our Café</h2><p>📞 Phone: 01000000000</p><p>📧 Email: hello@mochacafe.com</p><p>📍 Location: Egypt</p></section>
+<footer><p>© 2026 MOCHA Café | Made with love and coffee ☕</p></footer>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,30 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f8f1e8;color:#3e2723}
+header{background:#3e2723;color:#fff8ef;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header h1{font-size:27px}
+nav a{color:#fff8ef;text-decoration:none;margin:8px;font-weight:bold}
+nav a:hover{color:#d7b899}
+.hero{min-height:390px;background:linear-gradient(rgba(35,20,15,.62),rgba(35,20,15,.62)),url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1400") center/cover;color:white;display:flex;align-items:center;padding:55px 9%}
+.hero-content{max-width:550px}.eyebrow{letter-spacing:3px;color:#e4c7a8;font-size:13px;margin-bottom:15px}
+.hero h2{font-size:46px;line-height:1.15;margin-bottom:15px}
+.hero-content>p:not(.eyebrow){font-size:17px;line-height:1.6;margin-bottom:25px}
+.btn{display:inline-block;background:#a66a45;color:white;text-decoration:none;padding:13px 22px;border-radius:6px}
+.btn:hover,button:hover{background:#75452f}
+.section-title{text-align:center;font-size:32px;margin:42px 0 8px;color:#5d3829}
+.section-subtitle{text-align:center;color:#806657;margin-bottom:25px}
+.menu-container{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;padding:15px 20px 40px}
+.menu-card{width:250px;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(62,39,35,.13);transition:.3s}
+.menu-card:hover{transform:translateY(-6px)}
+.menu-card img{width:100%;height:175px;object-fit:cover}
+.card-content{text-align:center;padding:17px}.card-content h3{color:#75452f;margin-bottom:9px}
+.card-content p{color:#76645a;font-size:14px;min-height:35px}.card-content h4{margin:13px;font-size:18px}
+button{background:#8b5e45;color:white;border:0;padding:11px 17px;border-radius:6px;cursor:pointer;font-weight:bold}
+.cart-section{background:#ead8c5;margin:25px 8%;padding:28px;border-radius:12px;text-align:center}
+.cart-section h2{margin-bottom:18px}.cart-section h3{margin:20px}
+.cart-item{background:#fffaf5;padding:12px;margin:10px auto;max-width:520px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cart-item button{padding:6px 10px}
+.about,.contact{text-align:center;padding:35px 10%;line-height:1.8}.about{background:#fffaf5}
+.about h2,.contact h2{color:#75452f;margin-bottom:12px}
+footer{background:#3e2723;color:white;text-align:center;padding:18px}
+@media(max-width:600px){header{justify-content:center}nav{text-align:center}nav a{display:inline-block;margin:6px}.hero h2{font-size:34px}.menu-card{width:90%;max-width:330px}.cart-section{margin:20px 4%;padding:16px}}
